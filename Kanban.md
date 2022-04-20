@@ -8,13 +8,10 @@ Los motivadores
 
 Identificar los estados por lo que pasa lo que se produce en tu caso y plasmarlos en un tablero. Por ejemplo:
 
--------------------------------------------
 | Por hacer | Haciendo | Probando | Hecho |
 |-----------|----------|----------|-------|
 |           |          |          |       |
 ...
--------------------------------------------
-
 
 Las filas (carriles) es la forma como vamos a organizar la información. Por ejemplo puede ser por lo que hace cada uno del equipo (si necesitamos tener visualidad por persona), prioridades (Urgente, importante, no importante), por personas a quien se le tenga que entregar, etc. La cosa es que siempre se esté cuestionando sobre lo que se necesita con el fin de mejorar.
 
