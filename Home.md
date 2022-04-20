@@ -10,6 +10,7 @@
 > 5.5. [Daily](https://github.com/lstabile/scrum/wiki/Daily)\
 > 5.6. [Paso a paso para una retrospectiva](https://github.com/lstabile/scrum/wiki/Retrospectiva)\
 > 5.7. [¿Qué es un Sprint en Scrum?](https://github.com/lstabile/scrum/wiki/Sprint)\
-> 5.8. [Como crear historias de usuario](https://github.com/lstabile/scrum/wiki/UserStories)\
+> 5.8. [¿Cómo crear historias de usuario?](https://github.com/lstabile/scrum/wiki/UserStories)\
+> 5.9. [¿Cómo dividir historias de usuario?](https://github.com/lstabile/scrum/wiki/Dividir-User-Stories)
 
 
