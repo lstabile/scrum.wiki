@@ -1,0 +1,1 @@
+1. (¿Qué hace el Scrum Master)[(https://github.com/lstabile/scrum/wiki/ScrumMaster)]
