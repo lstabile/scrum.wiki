@@ -1,1 +1,1 @@
-[1. Agile](https://github.com/lstabile/scrum/wiki/Agile)
+1. [Agile](https://github.com/lstabile/scrum/wiki/Agile)
