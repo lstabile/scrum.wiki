@@ -22,7 +22,7 @@ Muchas veces las empresas dicen: "Una persona dedicada a ser PO no, pongamos a �
 
 # Sus Responsabilidades
 
-* **Crear las historias de usuario con los criterios de aceptación claros**. No es que él está trabajando en lo suyo y que cuando el equipo va a iniciar el Sprint él corre y pone cualquier título en cualquier parte. Eso no. Es hacerlo muy bien, darles el tiempo que se merecen para que queden perfectas y que sean las correctas. Entonces no es solo escribir las historias de usuario, sino haberse tomado el tiempo para identificarlas y empezar a plasmarlas priorizariamente con los criterios de aceptación claros. En  mostramos como crear historias de usuario.
+* **Crear las historias de usuario con los criterios de aceptación claros**. No es que él está trabajando en lo suyo y que cuando el equipo va a iniciar el Sprint él corre y pone cualquier título en cualquier parte. Eso no. Es hacerlo muy bien, darles el tiempo que se merecen para que queden perfectas y que sean las correctas. Entonces no es solo escribir las historias de usuario, sino haberse tomado el tiempo para identificarlas y empezar a plasmarlas priorizariamente con los criterios de aceptación claros. En [link](https://github.com/lstabile/scrum/wiki/Como-crear-historias-de-usuario) mostramos como crear historias de usuario.
 
 
 
