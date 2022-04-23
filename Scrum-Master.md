@@ -28,7 +28,13 @@ El tiene la capacidad de poder resolver los problemas uno a uno como conocer té
 
 * El Scrum Master es un líder, pero muy distinto al concepto de líder que estamos acostumbrados. Es un una persona servicial. No es la persona que manda, que ordena, que dirige de una forma abrupta; no es una persona controladora sino que es una persona mediadora. Es como que todos tienen el mismo rango pero el SM está encargado de guiar este marco de trabajo que se llama Scrum para que realmente potencialicemos todo lo que podamos hacer. 
 
-* El 
+* El Scrum Master esta encargado que para que no hayan problemas en el equipo, el mismo se comunique de manera asertiva. 
+
+* El Scrum Master no necesariamente tiene que saber desarrollar o realizar el producto como tal. A veces que sepa desarrollar trae de que empieza a hacer él también el trabajo del equipo y ya no hay esa persona que está mirando por encima a todo el equipo para ver que esta pasando. Se empieza a meter en los mismos problemas que todo el equipo y ya no hay Scrum Master. 
+
+* El resultado del Scrum Master es el mismo que el resultado del equipo porque él es el que los guía; él es el que está entregado a que el equipo sean lo que saquen adelante todo. Entonces si se quiere evaluar al Scrum Master, se debe evaluar como está el equipo. Si el equipo nunca saca nada a producción, hay problemas de comunicación, el equipo esta desmotivado, entonces ahí es donde tiene que estar el Scrum Master para analizar que es lo que esta pasando y buscar los medios para resolverlo. En cambio si el equipo esta motivado y sacan a producción una o varias veces en el Sprint entonces eso da una pauta de el Scrum Master está haciendo muy bien su trabajo
+
+
 
 
 
