@@ -28,5 +28,7 @@ Muchas veces las empresas dicen: "Una persona dedicada a ser PO no, pongamos a �
 
 * **Definir un Release Plan**. El Release Plan es esa visión a futuro que se tiene del proyecto. Se realiza por medio de la incepción al comenzar el proyecto que es con un impact mapping y un user story map. Es el encargado de que esto exista. El Release plan es su guía para ir llevando el proyecto a una feliz entrega; y entregas constantes que nos van llevando a entregar los objetivos de los releases y que nos llevan a tener un proyecto entregado en los términos que necesitamos. Así que éste es su día a día. 
 
-* **Tener claro el mínimo producto viable** 
+* **Tener claro el mínimo producto viable**. El mínimo producto viable es lo mínimo que tiene que salir del proyecto para que sea usable. No lo más lindo con los más detalles sino algo que se usa y es lo más importante. Según Pareto, el 20% de un proyecto es lo que se usará el 80% de las veces. Esto último no lo identifica el solo. Él realiza las reuniones con el equipo, trae a los Stakeholders, que son las personas interesadas en el proyecto y entre todos identifican todo esto (Release plan, mínimo producto viable).
+
+* **Utilizar técnicas de priorización** 
 
