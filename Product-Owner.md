@@ -24,5 +24,9 @@ Muchas veces las empresas dicen: "Una persona dedicada a ser PO no, pongamos a �
 
 * **Crear las historias de usuario con los criterios de aceptación claros**. No es que él está trabajando en lo suyo y que cuando el equipo va a iniciar el Sprint él corre y pone cualquier título en cualquier parte. Eso no. Es hacerlo muy bien, darles el tiempo que se merecen para que queden perfectas y que sean las correctas. Entonces no es solo escribir las historias de usuario, sino haberse tomado el tiempo para identificarlas y empezar a plasmarlas priorizariamente con los criterios de aceptación claros. En [link](https://github.com/lstabile/scrum/wiki/Como-crear-historias-de-usuario) mostramos como crear historias de usuario.
 
+* **Decidir que no entra en el proyecto**. Es parte de su día a día saber que se convertirá en historias de usuario y saber que no. 
 
+* **Definir un Release Plan**. El Release Plan es esa visión a futuro que se tiene del proyecto. Se realiza por medio de la incepción al comenzar el proyecto que es con un impact mapping y un user story map. Es el encargado de que esto exista. El Release plan es su guía para ir llevando el proyecto a una feliz entrega; y entregas constantes que nos van llevando a entregar los objetivos de los releases y que nos llevan a tener un proyecto entregado en los términos que necesitamos. Así que éste es su día a día. 
+
+* **Tener claro el mínimo producto viable** 
 
