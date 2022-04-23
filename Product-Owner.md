@@ -12,5 +12,13 @@ Muchas veces las empresas dicen: "Una persona dedicada a ser PO no, pongamos a �
 
 # Su Perfil
 
+* Debe ser una persona muy **estratégica**, que sea capaz de que se visualice el proyecto a lo lejos y de eso identificar lo más importante, de eso estructurarlo para que se teniendo listo (historias de usuario) para que el equipo lo tome en cada Sprint. 
+
+* **Que sepa decidir que va, y que no va** en el proyecto. Esto es muy importante. Porque decir que va puede ser tan sencillo como empezar a meter cosas, decirle que sí a la gente, mmh, algo sencillo. Pero decir no a una petición de un usuario, un gerente, un director, a un dueño de otra empresa. Y ese saber decir no es el que evita tener a un equipo trasnochando haciendo un montón de cosas que muchas veces son caprichos. Si le dejamos meter caprichos, nos llenas los Sprints de caprichos. Por eso necesitamos a esta persona para garantizar que lo que se hace es porque se tiene que hacer y no porque una persona de un cargo alto lo pidió, o porque se le ocurrió que si se podía hacer. 
+
+* **Que tenga habilidades comunicativas** porque va a ser la persona que recibe los requerimientos, que va y pregunta, evalúa que cosas se necesitan hacer en el proyecto y que le va a pasar esa información al equipo. Entonces necesitamos de una persona que realmente sepa entender las ideas y comunicarlas, expresarlas, adecuarlas. 
+
+* **Que disfrute** el guiar al equipo por realizar lo más importante. Debe saber ordenar, saber liderar y saber decir que no.
+
 # Sus Responsabilidades
 
