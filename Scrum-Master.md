@@ -16,6 +16,10 @@ El tiene la capacidad de poder resolver los problemas uno a uno como conocer té
 
 * Es un Scrum Master por equipo. Si se quiere usar el mismo Scrum Master para varios equipos, se le está quitando el tiempo de poder profundizar y encontrar los problemas que tiene cada equipo. Y termina siendo un Scrum Master que nada más va a las reuniones porque realmente no tiene ese tiempo para construir y pensar. 
 
-* El Scrum Master con el Product Owner
+* El Scrum Master con el Product Owner tienen que estar muy de la mano. Tiene que validar que realmente es un product owner, esta trabajando y le esta dedicando el tiempo necesario que el equipo requiere para sacar su producto adelante. Si ve que no tiene tiempo, cosa que es un problema muy común para solucionar, tiene que empezar a mover fichas como con quién hablar en la empresa porque necesitamos más tiempo de esta persona o si realmente necesitan otra persona que sí pueda ser el product owner. Ya cuando tiene la persona correcta, con el perfil correcto, entonces le empezará a ayudar para que el backlog se mantenga impecable. Como crear las historias de usuario, como crear los criterios de aceptación, como es la comunicación del product owner con el equipo. Entonces él mira que sea de la forma correcta para que Scrum funcione bien.
+
+* El Scrum Master también está pendiente de la comunicación entre el Product Owner y los Stakeholdes porque el Product Owner no necesariamente sabe todo lo más importante para el proyecto sino que son los Stakeholders.  
+
+
 
 
