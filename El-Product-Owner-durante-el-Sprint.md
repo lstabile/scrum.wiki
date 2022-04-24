@@ -1,0 +1,9 @@
+Arrancamos recordando que los **Stakeholders** son los interesados en el proyecto. Son los que necesitan que el equipo desarrolle le producto. La gente que pide al equipo. Ellos no son los Product Owner. Ellos necesitan un Product Owner intermedio que organice todas esas peticiones que los Stakeholders tienen. Dependerá mucho de que tantos Stakeholders hay. 
+
+Previo a que se inicie un Sprint debió estar el Product Owner, los Stakeholders, el equipo y todos los interesados sacando el Release Plan del proyecto. Ahí el Product Owner se va a nutrir de todo lo que viene para este proyecto y será lo que dará paso a que se pueda realizar por Sprint. Porque si de repente el Product Owner simplemente pidió a ellos que hay que hacer, de repente solo se están haciendo caprichos de los Stakeholders. 
+
+Supongamos que ya tenemos un Release Plan bien hecho que se inició con inception que empezó con Impact Mapping y User Story Maps. Eso fue lo primero que se tuvo que hacer en el proyecto y no es muy demorado. Una semana y eso ya esta listo. 
+
+Ahora sí, antes de la **Planeación** el Product Owner escribió historias de usuario para que ya en la reunión de Planeación todo estuviera listo, con criterios de aceptación muy claros. Sin eso no arranca la Planeación y de eso es encargado el Product Owner y de tenerlas muy bien claras. 
+
+Entonces el Product Owner lleva su backlog priorizado (ya sabe que es lo que viene primero), lo más pequeñitas posible y con muy claros criterios. Entonces el Product Owner muestra las historias de usuario, el equipo las selecciona y listo. Acá el equipo se va con sus tareas. En el transcurso del Sprint el Product Owner sigue mirando las historias de usuario que van para siguientes Sprints, o sea refinando el backlog. 
