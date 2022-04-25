@@ -8,5 +8,7 @@ Cuando tú decides implementar Scrum, empezarás a trabajar por Sprints y esto e
 
 3. **Demuestra el progreso**. Desde los primeros Sprints ya comenzamos a ver que se están generando resultados. No tienes que esperar a que se termine todo un proyecto para empezar a verlos. Si estás trabajando correctamente vas a comenzar a utilizar lo más importante de tu producto desde el principio. Y cada vez agregarle más cosas para poderlo utilizar y sacarle provecho. 
 
-4. ** Evita el perfeccionismo innecesario**. 
+4. **Evita el perfeccionismo innecesario**. Tenemos en los proyectos la tendencia a concentrarnos a pulir una parte sabiendo que vienen otras más adelante. En cambio acá, como tenemos una entrega que se va a hacer al finalizar el Sprint, no tenemos mucho tiempo para estar puliendo. Ya en el siguiente Sprint estaremos en otros temas y eso otro será el pasado. 
+
+5. **Motiva al cierre**. 
 
