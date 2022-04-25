@@ -23,6 +23,8 @@ Para esta parte, en esta oportunidad se propone hacer un ejercicio que se se lla
 
 # Seleccionar el punto más importante por mejorar 
 
+Luego de tener ya la parte de un futuro ideal en la recolección de datos, pasa entonces el a futuro a preguntar si ese es el futuro ideal, entonces detectemos que es lo que nos falta ahora para poder lograrlo. Entonces el equipo vuelve otra vez con los Post it y ponen sus ideas. Finalmente van a salir ahí los problemas que ve el equipo para estar en un estado ideal, ya sea del equipo, del proyecto o del Sprint. 
+
 # Decidir que vamos a hacer para mejorarlo
 
 
