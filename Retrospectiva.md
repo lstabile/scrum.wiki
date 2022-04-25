@@ -27,7 +27,7 @@ Luego de tener ya la parte de un futuro ideal en la recolección de datos, pasa 
 
 Dado que ya tenemos un montón de información lo que tenemos que hacer ahora es comenzar a acotar para quedarnos con lo que es realmente más importante para que generemos la mejora de esta Retrospectiva. Entonces agrupamos por temas similares (las unimos por cosas relacionadas). Cuando tengamos los grupitos ya armados (Post it relacionados) podremos decir cual nos parece más relevante. Esto obtiene del grupo que tiene más Post it; por eso es una idea por Post it. 
 
-Una vez que tenemos identificado el problema más relevante (el que tiene más Post it), ya tendremos seleccionado **el punto más importante a mejorar**. 
+Una vez que tenemos identificado el problema más relevante (el que tiene más Post it), ya tendremos seleccionado **el punto más importante a mejorar** y pasamos con eso al paso final: **decidir que vamos a hacer para mejorarlo**
 
 # Decidir que vamos a hacer para mejorarlo
 
