@@ -25,6 +25,10 @@ Para esta parte, en esta oportunidad se propone hacer un ejercicio que se se lla
 
 Luego de tener ya la parte de un futuro ideal en la recolección de datos, pasa entonces el a futuro a preguntar si ese es el futuro ideal, entonces detectemos que es lo que nos falta ahora para poder lograrlo. Entonces el equipo vuelve otra vez con los Post it y ponen sus ideas. Finalmente van a salir ahí los problemas que ve el equipo para estar en un estado ideal, ya sea del equipo, del proyecto o del Sprint. 
 
+Dado que ya tenemos un montón de información lo que tenemos que hacer ahora es comenzar a acotar para quedarnos con lo que es realmente más importante para que generemos la mejora de esta Retrospectiva. Entonces agrupamos por temas similares (las unimos por cosas relacionadas). Cuando tengamos los grupitos ya armados (Post it relacionados) podremos decir cual nos parece más relevante. Esto obtiene del grupo que tiene más Post it; por eso es una idea por Post it. 
+
+Una vez que tenemos identificado el problema más relevante (el que tiene más Post it), ya tendremos seleccionado **el punto más importante a mejorar**. 
+
 # Decidir que vamos a hacer para mejorarlo
 
 
