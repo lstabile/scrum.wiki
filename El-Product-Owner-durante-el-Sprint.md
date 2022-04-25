@@ -24,4 +24,7 @@ Luego la **Retrospectiva** es un espacio de mejora que guía el Scrum Master. Aq
 
 Luego, como ya tiene las cosas preparadas y lista (backlog) volvemos a la **Planning** que ya es volver a hacer el otro ciclo. 
 
+Esto deja claro que el Product Owner tiene suficiente trabajo como para estar dedicado al proyecto. Si un Product Owner tiene un porcentaje mejor asignado al proyecto eso se ve reflejado en las historias, en la falta de conversación tanto con los Stakeholders como con el equipo, en la falta de tiempo para pensar  que no va, que sí va, como lo converso, que les digo; y eso finalmente será lo que afecte al proyecto. Entonces dediquen a sus Product Owner, sáquenles el tiempo, tiene que estar al 100% porque tienen mucho que hacer para que el proyecto funcione excelentemente.
+ 
+
 
