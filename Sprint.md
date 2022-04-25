@@ -10,5 +10,9 @@ Cuando tú decides implementar Scrum, empezarás a trabajar por Sprints y esto e
 
 4. **Evita el perfeccionismo innecesario**. Tenemos en los proyectos la tendencia a concentrarnos a pulir una parte sabiendo que vienen otras más adelante. En cambio acá, como tenemos una entrega que se va a hacer al finalizar el Sprint, no tenemos mucho tiempo para estar puliendo. Ya en el siguiente Sprint estaremos en otros temas y eso otro será el pasado. 
 
-5. **Motiva al cierre**. 
+5. **Motiva al cierre**. En proyectos grandes donde se tiene que entregar un producto dentro de varios meses, que al principio muestra un avance total del proyecto pero después cuando llega al 80% como que avanza cada vez más lento y ahí se queda muchísimo tiempo en esa última parte. Pues esto es porque justo ahí están en el cierre y justamente en el cierre es donde salen todos los problemas. Con Sprints el producto va a tener muchos cierres, uno por cada Sprint donde nos va a evitar que pase eso al final. 
+
+6. **Mejora la previsibilidad**. Sabemos que en los proyectos no podemos decir con certeza de aquí a un año todo lo que puntualmente tendrá el proyecto, pero en este caso si lo podemos decir en 15 días, en 1 semana, en 3 semanas o en 1 mes. Es importante establecer siempre los tiempos fijos; por ejemplo 2 semanas porque si no es así es muy difícil de que el equipo se acostumbre a tener un ritmo de entrega y a poder saber con cuánto se puede comprometer en un Sprint. Para eso siempre necesitamos que sean fijos. 
+
+Ahora llevado a la implementación suele surgir una duda si en cada una de las cajas de tiempo hay que planear, entregar o mejorar; si ésto se hace afuera. Ambas formas pueden servir. 
 
