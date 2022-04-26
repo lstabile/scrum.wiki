@@ -14,5 +14,13 @@ Cuando tú decides implementar Scrum, empezarás a trabajar por Sprints y esto e
 
 6. **Mejora la previsibilidad**. Sabemos que en los proyectos no podemos decir con certeza de aquí a un año todo lo que puntualmente tendrá el proyecto, pero en este caso si lo podemos decir en 15 días, en 1 semana, en 3 semanas o en 1 mes. Es importante establecer siempre los tiempos fijos; por ejemplo 2 semanas porque si no es así es muy difícil de que el equipo se acostumbre a tener un ritmo de entrega y a poder saber con cuánto se puede comprometer en un Sprint. Para eso siempre necesitamos que sean fijos. 
 
-Ahora llevado a la implementación suele surgir una duda si en cada una de las cajas de tiempo hay que planear, entregar o mejorar; si ésto se hace afuera. Ambas formas pueden servir. 
+Ahora llevado a la implementación suele surgir una duda si en cada una de las cajas de tiempo hay que planear, entregar o mejorar; si ésto se hace afuera. Ambas formas pueden servir. Suponiendo que los Sprints son de una semana podemos tener:
 
+1. Inicia el Sprint el lunes con la Planning, y el viernes tenemos la Review y la Retro.
+2. El lunes iniciamos la Planning y desde el Martes arrancamos el Sprint. Luego de 5 días terminamos el Sprint que nos da el siguiente Lunes y el martes hacemos la Review y la Retro. El miércoles seguimos con la Planeación del siguiente Sprint y así sucesivamente.
+
+Cualquiera de las dos nos sirve porque en ambas estamos teniendo un tiempo fijo de construcción. Entonces el equipo tiene como acomodarse para ir entregando por Sprint. 
+
+Un mal hábito del 2. es que los equipos por el hecho de no completar con todas las tareas del Sprint tome algún día más en hacerlo. Eso no es adecuado. Si no se alcanzó igualmente debe terminar ahí y luego evaluar por qué no alcanzó para que en el próximo si lo pueda hacer. También al finalizar un Sprint debe iniciar el siguiente para que el equipo lleve siempre un ritmo constante. Y lo más importante es que en cada caja de tiempo se le esté haciendo una entrega al cliente. Con esto de verdad es un equipo ágil. Si por más que tengamos Sprints, en cada uno lo que se produce se guarda y después entregársela al cliente, no es algo diferente a lo que es un proyecto tradicional. Entonces de verdad hay que organizarse para entregar en cada caja de tiempo algo que ya sea lo más importante para el cliente. 
+
+ 
