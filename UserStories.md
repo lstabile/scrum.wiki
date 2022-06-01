@@ -36,12 +36,11 @@ La Conversación se hace en la Planeación, donde está el PO y el equipo; y en 
  
 Para las personas que están escribiendo historias de usuario, que es el PO tenemos el modelo INVEST que es lo que le ayuda cuando las está definiendo (como la divido, como la separo, que tan grande dejo una, como hago para dividir una de la otra). Este modelo es que cada historia de usuario debe cumplir con lo siguiente:
 
-I: Independiente: que no dependa de otra para poder funcionar. No programemos dos historias dependientes para el mismo Sprint.
-N: Negociable: No llevarla tan completa porque justamente por eso la historia de usuario es pequeña. El PO lleva lo que van a conversar y en medio de la conversación podrán salir cosas mejores que el equipo de desarrollo puede ver y que el PO no la había visto.
-
-V: Valiosa: Que una historia de usuario no dependa de otra para generar valor. 
-E: Estimable: Que el equipo pueda decir cual es la dificultad que tiene esta historia de usuario de otra para poder decir con cuantas se pueden comprometer durante el Sprint.
-S: Small: Debe ser pequeña. Una historia de usuario primero debe caber en un Sprint y segundo no debe estar al límite de que una persona se demore todo el Sprint haciéndola porque vamos a correr el riesgo de que no se termine en ese mismo Sprint.  Por eso se recomienda hacerla lo más pequeña posible. 
-T: Testeable: Que una persona pueda decir cuando una historia está lista y que pueda verificarlo. 
+* **I**: Independiente: que no dependa de otra para poder funcionar. No programemos dos historias dependientes para el mismo Sprint.
+* **N**: Negociable: No llevarla tan completa porque justamente por eso la historia de usuario es pequeña. El PO lleva lo que van a conversar y en medio de la conversación podrán salir cosas mejores que el equipo de desarrollo puede ver y que el PO no la había visto.
+* **V**: Valiosa: Que una historia de usuario no dependa de otra para generar valor. 
+* **E**: Estimable: Que el equipo pueda decir cual es la dificultad que tiene esta historia de usuario de otra para poder decir con cuantas se pueden comprometer durante el Sprint.
+* **S**: Small: Debe ser pequeña. Una historia de usuario primero debe caber en un Sprint y segundo no debe estar al límite de que una persona se demore todo el Sprint haciéndola porque vamos a correr el riesgo de que no se termine en ese mismo Sprint.  Por eso se recomienda hacerla lo más pequeña posible. 
+* **T**: Testeable: Que una persona pueda decir cuando una historia está lista y que pueda verificarlo. 
 
 Estar jugando con esto no es fácil. Por ejemplo lograr que una historia de usuario sea Valiosa y que sea Pequeña al mismo tiempo es un juego muy importante. Por esto tenemos el rol del PO y este es gran parte de su trabajo (Crear las historias de usuario, mantenerlas claras, mantener sus criterios de aceptación claros y estar presente para conversarlas). Las historias de usuario difícilmente estén bien hechas si no tenemos un rol de PO encargado de hacerlas; y de hacerlas muy bien hechas. 
